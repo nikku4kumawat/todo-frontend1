@@ -24,7 +24,7 @@ export const updateTodo = (id, data) => {
   return API.put(`${baseURL}/updatetodo/${id}`, data);
 };
 
-export default API;
+
 
 
 
