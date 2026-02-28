@@ -6,22 +6,22 @@ const API = axios.create({
 
 // GET all todos
 export const getTodos = () => {
-  return API.get("/gettodos");
+  return API.get("${baseURL}/gettodos");
 };
 
 // CREATE todo
 export const createTodo = (data) => {
-  return API.post("/createtodo", data);
+  return API.post("${baseURL}/createtodo", data);
 };
 
 // DELETE todo
 export const deleteTodo = (id) => {
-  return API.delete(`/deletetodo/${id}`);
+  return API.delete(`${baseURL}/deletetodo/${id}`);
 };
 
 // UPDATE todo
 export const updateTodo = (id, data) => {
-  return API.put(`/updatetodo/${id}`, data);
+  return API.put(`${baseURL}/updatetodo/${id}`, data);
 };
 
 export default API;
