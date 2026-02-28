@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = axios.create({
+export const API = axios.create({
   baseURL: "https://todo-backend-3-d35a.onrender.com/api/v1",
 });
 
