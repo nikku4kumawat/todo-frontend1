@@ -1,27 +1,21 @@
 import axios from "axios";
 
-export const API = axios.create({
-  baseURL: "https://todo-backend-3-d35a.onrender.com/api/v1",
-});
+const API = "https://todo-backend-3-d35a.onrender.com/api/v1";
 
-// GET all todos
-export const getTodos = () => {
-  return API.get("${baseURL}/gettodos");
+export const getTodos = async () => {
+  return axios.get(`${API}/gettodos`);
 };
 
-// CREATE todo
-export const createTodo = (data) => {
-  return API.post("${baseURL}/createtodo", data);
+export const createTodo = async (data) => {
+  return axios.post(`${API}/createtodo`, data);
 };
 
-// DELETE todo
-export const deleteTodo = (id) => {
-  return API.delete(`${baseURL}/deletetodo/${id}`);
+export const deleteTodo = async (id) => {
+  return axios.delete(`${API}/deletetodo/${id}`);
 };
 
-// UPDATE todo
-export const updateTodo = (id, data) => {
-  return API.put(`${baseURL}/updatetodo/${id}`, data);
+export const updateTodo = async (id, data) => {
+  return axios.put(`${API}/updatetodo/${id}`, data);
 };
 
 
